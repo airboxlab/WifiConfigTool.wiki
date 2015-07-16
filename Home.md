@@ -33,7 +33,7 @@ How to set Wifi credentials in Airboxlab.
 ![Airboxlab-Drivers-installer](http://foobot.io/2keep/airboxlab/Airboxlab-Drivers-installer.png) ![Airboxlab-Drivers-installer2](http://foobot.io/2keep/airboxlab/Airboxlab-Drivers-installer2.png)
 
 * Connect the airboxlab to a USB port of your computer and then switch it ON by moving the switch at the bottom of the airboxlab towards the center.
-* Download, install and start the following [application](http://foobot.io/2keep/airboxlab/Airboxlab_WiFi_Configurator_installer) to configure your wifi access.
+* Download, install and start the following [application](http://foobot.io/2keep/airboxlab/Airboxlab_WiFi_Configurator_installer.exe) to configure your wifi access.
   * Make sure that the airboxlab is plugged to your computer.
   * If your WiFi signal is available, choose it in the list and enter the passphrase if needed
 
